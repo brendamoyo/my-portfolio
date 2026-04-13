@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brenda Moyo portfolio website" />
+  <title>Brenda Moyo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#hero" aria-label="Go to top">B.M</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero reveal">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-name"><span id="hero-typed" aria-live="polite"></span><span class="cursor" aria-hidden="true">|</span></h1>
+          <p class="hero-subtitle">Student at Uncommon | Aspiring Software Developer</p>
+          <p class="hero-description">I build simple and modern web experiences.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/263717616608" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+              <span aria-hidden="true">WA</span> Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="icon-row" aria-label="Hero contact links">
+            <a class="icon-btn" href="https://wa.me/263717616608" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+            <a class="icon-btn" href="https://github.com/brendamoyo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+            <a class="icon-btn" href="mailto:alwandemasie@gmail.com" aria-label="Email">@</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="image-ring" aria-hidden="true"></div>
+          <img class="hero-image" src="/images/Brenda.jpeg" alt="Portrait of Brenda Moyo" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section reveal">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img src="/Focused work in a modern workspace.png" alt="Workspace with code on screen" loading="lazy" />
+        </div>
+
+        <div class="about-content">
+          <h2>About Me</h2>
+          <p>
+            I am a student at Uncommon based in Bulawayo, passionate about building modern, user-friendly websites.
+          </p>
+
+          <div class="bio-extra" id="bio-extra" hidden>
+            <p>
+              I enjoy turning ideas into real digital experiences and continuously improving my skills in frontend development and design. My focus is creating clean, responsive interfaces that are practical and easy to use.
+            </p>
+          </div>
+
+          <div class="about-actions">
+            <button class="btn btn-secondary" id="read-more-btn" type="button" aria-expanded="false" aria-controls="bio-extra">Read More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Frontend</h3>
+            <ul>
+              <li><span>HTML</span><div class="bar"><i style="width: 88%"></i></div></li>
+              <li><span>CSS</span><div class="bar"><i style="width: 84%"></i></div></li>
+              <li><span>JavaScript</span><div class="bar"><i style="width: 78%"></i></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Tools</h3>
+            <ul>
+              <li><span>Git</span><div class="bar"><i style="width: 72%"></i></div></li>
+              <li><span>VS Code</span><div class="bar"><i style="width: 86%"></i></div></li>
+              <li><span>Chrome DevTools</span><div class="bar"><i style="width: 74%"></i></div></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section reveal">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">WD</div>
+            <h3>Web Design</h3>
+            <p>Modern page layouts with clean visual hierarchy and strong usability.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">FE</div>
+            <h3>Frontend Development</h3>
+            <p>Responsive websites built with semantic HTML, CSS, and JavaScript.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">BE</div>
+            <h3>Backend Development</h3>
+            <p>Server-side logic and database-aware systems that support modern apps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-subtitle">Some of my recent work</p>
+
+        <div class="project-tabs" role="tablist" aria-label="Project categories">
+          <button type="button" class="project-tab active" data-tab="personal" aria-selected="true">Personal</button>
+          <button type="button" class="project-tab" data-tab="gift" aria-selected="false">Gift</button>
+          <button type="button" class="project-tab" data-tab="business" aria-selected="false">Business</button>
+          <button type="button" class="project-tab" data-tab="mobile" aria-selected="false">Mobile</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="business">
+            <img src="/Brainwave.png" alt="Brainwave website project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Brainwave Website</h3>
+              <p>A modern website project focused on polished layout, clean sections, and responsive design.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/brainwave-website" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="business">
+            <img src="/Sweet treats.png" alt="Sweet treats website project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Sweet-Treats Website</h3>
+              <p>A themed website with engaging visual sections and user-friendly presentation.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/Sweet-Treats-website" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile">
+            <img src="/weather.png" alt="Weather app project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Weather App</h3>
+              <p>A weather interface project for practicing JavaScript logic and API-based UI flows.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/weather-app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="personal">
+            <img src="/my web.png" alt="My first website project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>My First Website</h3>
+              <p>An early foundational project focused on learning HTML, CSS structure, and page layout.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/My-first-website" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="personal">
+            <img src="/calculator.png" alt="Calculator app project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Calculator</h3>
+              <p>A calculator project built to strengthen JavaScript events, logic handling, and UI interaction.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/Calculator" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="gift">
+            <img src="/pop up.png" alt="Pop up message project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Pop Up Message</h3>
+              <p>A micro-interaction project centered on popup messaging behavior and user feedback timing.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/pop_up_message" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="business">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=" alt="Student register project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Student Register</h3>
+              <p>A student registration interface project focused on form structure and data-entry flow.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/student-register" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="gift">
+            <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=900&q=80" alt="Age calculator project preview" loading="lazy" />
+            <div class="project-body">
+              <h3>Age Calculator</h3>
+              <p>An age calculator app project that practices date calculations and result presentation.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/brendamoyo/agecalculator" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section reveal">
+      <div class="container experience-card">
+        <h2>Experience</h2>
+        <p>I am currently a student at Uncommon based in Bulawayo, learning and building modern web applications.</p>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section reveal">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="testimonial-grid">
+          <article class="testimonial-card"><p>"Brenda is thoughtful and consistent, always improving the quality of every project."</p><h3>Musa</h3></article>
+          <article class="testimonial-card"><p>"Clear communication and clean frontend work with strong attention to user experience."</p><h3>Sandie</h3></article>
+          <article class="testimonial-card"><p>"Reliable, easy to work with, and committed to shipping polished interfaces."</p><h3>Thabo</h3></article>
+          <article class="testimonial-card"><p>"A fast learner with a great eye for modern UI and practical implementation."</p><h3>Theodore</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section reveal">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Let's Connect</h2>
+          <p>Feel free to reach out to me.</p>
+          <ul class="social-links" aria-label="Social links">
+            <li><a href="https://github.com/brendamoyo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+            <li><a href="mailto:alwandemasie@gmail.com" aria-label="Email">Email</a></li>
+            <li><a href="https://wa.me/263717616608" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a></li>
+          </ul>
+          <a class="btn btn-whatsapp" href="https://wa.me/263717616608" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+            <span aria-hidden="true">WA</span> Chat on WhatsApp
+          </a>
+        </div>
+
+        <form id="contact-form" class="contact-form" action="https://formsubmit.co/alwandemasie@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New Portfolio Contact Message" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required autocomplete="name" />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email" />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <h2>Brenda Moyo</h2>
+      <div class="footer-icons" aria-label="Footer contact links">
+        <a class="icon-btn" href="https://wa.me/263717616608" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+        <a class="icon-btn" href="https://github.com/brendamoyo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a class="icon-btn" href="mailto:alwandemasie@gmail.com" aria-label="Email">@</a>
+      </div>
+      <small>© 2026 Brenda Moyo</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
